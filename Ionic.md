@@ -14,7 +14,7 @@ Source: https://ionicframework.com/docs/angular/your-first-app
 `type=ionic-angular` ionic 3
 `type=angular` ionic 4
 
-###Splash Screen and Icons
+### Splash Screen and Icons
 Use Lunacy (sketch for windows) to develop svgs, png, jpgs
 Source: https://ionicframework.com/docs/cli/commands/cordova-resources
 Icon must be 1024 x 1024
